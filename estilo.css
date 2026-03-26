@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+body {
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+
+    background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)), 
+                      url('https://thumbs.dreamstime.com/b/car-showroom-concept-background-new-vehicles-ready-purchase-auto-dealership-presents-row-cars-modern-design-retail-business-367502284.jpg'); 
+    background-size: cover;
+    background-attachment: fixed; 
+    background-position: center;
+    color: #333;
+}
+
+
+header {
+    background-color: rgba(0, 0, 0, 0.9); 
+    color: white;
+    text-align: center;
+    padding: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav {
+    background-color: rgba(34, 34, 34, 0.85);
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    font-weight: bold;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    padding: 50px 20px;
+    gap: 30px; 
+}
+
+
+.car-card {
+    background-color: rgba(255, 255, 255, 0.95); 
+    width: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    -webkit-box-shadow: 4px 4px 20px 0px rgba(0,0,0,0.6);
+    box-shadow: 4px 4px 20px 0px rgba(0,0,0,0.6);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 8px 8px 30px 0px rgba(0,0,0,0.8);
+}
+
+.car-brand {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    display: block;
+    color: #555;
+    text-transform: uppercase;
+}
+
+.car-image-container {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.car-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+
+.car-model {
+    font-size: 1.4rem;
+    margin: 10px 0;
+    color: #000;
+    font-weight: 700;
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.9);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-weight: bold;
+    border-top: 2px solid white;
+}
